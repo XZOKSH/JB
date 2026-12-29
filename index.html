@@ -1,0 +1,327 @@
+
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zoksh</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #000;
+  color: #d4af37;
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+
+.page {
+  display: none;
+  min-height: 100vh;
+  padding: 30px 20px;
+}
+
+.page.active {
+  display: block;
+}
+
+h1 {
+  margin: 60px 0 45px;
+  font-size: 34px;
+}
+
+.button {
+  display: block;
+  width: 100%;
+  max-width: 350px;
+  margin: 20px auto;
+  padding: 20px 12px;
+  background: #151515;
+  color: #d4af37;
+  border: 2px solid #d4af37;
+  border-radius: 13px;
+  font-size: 19px;
+  font-weight: bold;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.button:active {
+  background: #d4af37;
+  color: #000;
+}
+
+input {
+  display: block;
+  width: 100%;
+  max-width: 350px;
+  margin: 20px auto;
+  padding: 17px;
+  background: #151515;
+  border: 2px solid #d4af37;
+  color: white;
+  border-radius: 10px;
+  text-align: center;
+  font-size: 17px;
+}
+
+.back {
+  background: #292929;
+}
+
+.message {
+  color: #ff5555;
+}
+
+.footer {
+  margin: 45px auto 10px;
+  color: #888;
+  font-size: 14px;
+  letter-spacing: 1px;
+}
+
+.offline-screen {
+  min-height: 100vh;
+  padding: 28px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: radial-gradient(circle at top, #29200a 0%, #090909 42%, #000 78%);
+}
+.offline-card {
+  width: 100%;
+  max-width: 430px;
+  padding: 30px 22px;
+  border: 1px solid #b8942e;
+  border-radius: 20px;
+  background: linear-gradient(145deg, #171717, #050505);
+  box-shadow: 0 0 35px rgba(212,175,55,.16);
+}
+.offline-logo {
+  font-size: 38px;
+  font-weight: 900;
+  letter-spacing: 3px;
+  color: #e5c45a;
+  text-shadow: 0 0 18px rgba(212,175,55,.35);
+}
+.offline-sub {
+  color: #b9b9b9;
+  line-height: 1.7;
+  margin: 14px 0 24px;
+}
+.offline-status {
+  min-height: 24px;
+  color: #d4af37;
+  font-size: 14px;
+  margin-top: 12px;
+}
+.offline-screen .button:disabled {
+  opacity: .55;
+  cursor: wait;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- شاشة Offline Cache التي تظهر أولاً -->
+<section id="offline-start" class="offline-screen">
+  <div class="offline-card">
+    <div class="offline-logo">ZOKSH</div>
+    <h2 style="margin:18px 0 8px;color:#d4af37">OFFLINE CACHE</h2>
+    <p class="offline-sub">جهّز نسخة الكاش لتقدر تفتح واجهة Zoksh حتى بدون إنترنت بعد أول زيارة.</p>
+    <button id="cache-button" class="button" onclick="prepareOfflineCache()">Download Offline Cache</button>
+    <button id="enter-button" class="button" onclick="enterWebsite()" style="display:none">Enter Website</button>
+    <div id="cache-status" class="offline-status">اضغط تحميل الآن لتجهيز ملفات الموقع.</div>
+  </div>
+  <div class="footer">Coded By Ziad Barhoma</div>
+</section>
+
+<!-- الصفحة الرئيسية -->
+<section id="home" class="page">
+  <h1>Zoksh</h1>
+
+  <button class="button" onclick="showPage('ps4')">
+    PS4 Golden Hen
+  </button>
+
+  <button class="button" onclick="showPage('vip')">
+    14.05 Payload
+  </button>
+
+  <div class="footer">Coded By Ziad Barhoma</div>
+</section>
+
+<!-- صفحة PS4 -->
+<section id="ps4" class="page">
+  <h1>PS4 Golden Hen</h1>
+
+  <a class="button"
+     href="https://webkitty.arabpixel.net/"
+     target="_blank">
+    Golden Hen Payload 1
+  </a>
+
+  <a class="button"
+     href="https://mansoor0x.github.io/polpNO/"
+     target="_blank">
+    Golden Hen Payload 2
+  </a>
+
+
+  <a class="button"
+     href="https://gamerhack.github.io/900v3/index.html"
+     target="_blank">
+    Golden Hen Payload 3
+  </a>
+
+  <a class="button"
+     href="https://gamerready.github.io/op1/load.html#payload-goldhen"
+     target="_blank">
+    Golden Hen Payload 4
+  </a>
+
+
+  <a class="button"
+     href="https://gamerhack.github.io/g2all/index.html"
+     target="_blank">
+    Golden Hen Payload 5
+  </a>
+
+
+  <a class="button"
+     href="https://raw13g.github.io"
+     target="_blank">
+    Golden Hen Payload 6
+  </a>
+
+
+  <a class="button"
+     href="https://patnawa.github.io/GoldhenPS4/g2all/"
+     target="_blank">
+    Golden Hen Payload 7
+  </a>
+
+  <a class="button"
+     href="https://well0nez.github.io/afterglow-web/index.html"
+     target="_blank">
+    Golden Hen Payload 8
+  </a>
+
+  <a class="button"
+     href="https://kar0218.github.io/index.html"
+     target="_blank">
+    Golden Hen Payload 9
+  </a>
+
+  <a class="button"
+     href="https://gamerready.github.io/op1/index.html#alt=1"
+     target="_blank">
+    Golden Hen Payload 10
+  </a>
+
+
+  <a class="button"
+     href="https://b33goldhen.github.io/b33goldhen/"
+     target="_blank">
+    Golden Hen Payload 11
+  </a>
+
+  <a class="button"
+     href="https://ps4.dpdns.org/gh/index.html"
+     target="_blank">
+    Golden Hen Payload 12
+  </a>
+  <a class="button"
+     href="https://ps4.dpdns.org/jk/index.html"
+     target="_blank">
+    Golden Hen Payload 13
+  </a>
+
+  <button class="button back" onclick="showPage('home')">
+    رجوع
+  </button>
+
+  <div class="footer">Coded By Ziad Barhoma</div>
+</section>
+
+<!-- صفحة VIP -->
+<section id="vip" class="page">
+  <h1>Zoksh</h1>
+  <h2>VIP LINKS</h2>
+
+
+  <a class="button"
+     href="https://mansoor0x.github.io/exlpo/"
+     target="_blank">
+    14.05 Payload 1
+  </a>
+
+
+  <a class="button"
+     href="https://ps4.dpdns.org/exl/index.html"
+     target="_blank">
+    14.05 Payload 2
+  </a>
+
+  <button class="button back" onclick="showPage('home')">
+    الصفحة الرئيسية
+  </button>
+
+  <div class="footer">Coded By Ziad Barhoma</div>
+</section>
+
+<script>
+function showPage(id) {
+  document.querySelectorAll('.page').forEach(page => {
+    page.classList.remove('active');
+  });
+  document.getElementById(id).classList.add('active');
+}
+
+async function prepareOfflineCache() {
+  const button = document.getElementById('cache-button');
+  const status = document.getElementById('cache-status');
+  const enter = document.getElementById('enter-button');
+
+  if (!('serviceWorker' in navigator) || !('caches' in window)) {
+    status.textContent = 'المتصفح لا يدعم Offline Cache. افتح الموقع من Chrome عبر HTTPS.';
+    return;
+  }
+
+  button.disabled = true;
+  button.textContent = 'Preparing...';
+  status.textContent = 'جاري حفظ ملفات الموقع...';
+
+  try {
+    const registration = await navigator.serviceWorker.register('./service-worker.js');
+    await navigator.serviceWorker.ready;
+
+    const cache = await caches.open('zoksh-goldhen-v2');
+    await cache.addAll(['./', './index.html']);
+
+    status.textContent = 'تم تجهيز Offline Cache بنجاح.';
+    button.textContent = 'Cache Ready ✓';
+    enter.style.display = 'block';
+  } catch (error) {
+    console.error(error);
+    status.textContent = 'تعذر تجهيز الكاش. تأكد أن الموقع مرفوع على GitHub Pages وافتحه بالإنترنت.';
+    button.disabled = false;
+    button.textContent = 'Try Again';
+  }
+}
+
+function enterWebsite() {
+  document.getElementById('offline-start').style.display = 'none';
+  document.getElementById('home').classList.add('active');
+}
+</script>
+
+</body>
+</html>
